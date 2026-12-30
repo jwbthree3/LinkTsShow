@@ -1,0 +1,31 @@
+
+.link-edit input[readonly] {
+  background: #e9f0eb;
+  border-color: #d3ddd8;
+  color: #536260;
+  cursor: not-allowed;
+}
+
+.link-edit .add-actions .danger {
+  margin-left: auto;
+  background: #ad4a37;
+  color: white;
+  border: 0;
+}
+
+.Msg {
+  font-size: 22px;
+  font-weight: bold;
+  color: #26c54e;
+}
+
+@media (max-width: 600px) {
+  .link-edit .add-actions {
+    flex-wrap: wrap;
+  }
+
+  .link-edit .add-actions .danger {
+    flex: 1 0 100%;
+    margin-left: 0;
+  }
+}

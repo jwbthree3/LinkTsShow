@@ -1,0 +1,111 @@
+.content {
+  border-bottom: solid 1px #000;
+  margin-bottom: 5px;
+  padding-bottom: 5px;
+}
+
+form div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: end;
+}
+
+form div label {
+  display: flex;
+  flex-direction: column;
+  min-width: 150px;
+  line-height: normal;
+  gap: 4px;
+}
+
+#numOfRow {
+  flex: 0 0 80px;
+  min-width: 50px;
+}
+
+form div label:last-child {
+  flex: 0 0 75px;
+  min-width: 50px;
+}
+
+.ddlselect select {
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #b9c6c1;
+  border-radius: 4px;
+  background: white;
+  font: inherit;
+  line-height: normal;
+}
+
+form div input,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.actions {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  gap: 8px;
+  align-items: center;
+  white-space: nowrap;
+  margin-top: 10px;
+}
+
+form div .actions button,
+form div .actions a {
+  flex: 0 0 auto;
+}
+
+form div input,
+textarea {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #b9c6c1;
+  border-radius: 4px;
+  background: white;
+  font: inherit;
+}
+form div textarea {
+  height: 44px;
+  min-width: 200px;
+}
+
+button,
+.clear {
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 4px;
+  font: inherit;
+}
+button {
+  border: 0;
+  background: #176b5b;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#labelCheckBox {
+  display: inline-block;
+}
+
+#labelCheckBox input {
+  display: inline-block;
+  height: 15px;
+  width: 15px;
+  vertical-align: middle;
+}
+
+#labelCheckBox input,
+span {
+  margin-top: 0px;
+}

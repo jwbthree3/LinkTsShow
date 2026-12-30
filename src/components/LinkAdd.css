@@ -1,0 +1,107 @@
+
+.link-add form {
+  max-width: 900px;
+}
+
+.link-add .add-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 16px;
+  align-items: start;
+}
+
+.link-add .field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.link-add .field-wide {
+  grid-column: 1 / -1;
+}
+
+.link-add input,
+.link-add select,
+.link-add textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #b9c6c1;
+  border-radius: 4px;
+  background: white;
+  font: inherit;
+  font-weight: normal;
+  line-height: normal;
+}
+
+.link-add textarea {
+  height: auto;
+  min-height: 80px;
+  resize: vertical;
+}
+
+.link-add .add-actions {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: solid 1px #d3ddd8;
+}
+
+.link-add .add-actions button {
+  min-height: 40px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 4px;
+  background: #176b5b;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.link-add .add-actions button.secondary {
+  background: transparent;
+  border: 1px solid #b9c6c1;
+  color: #334441;
+}
+
+.hide{
+  display: none;
+}
+
+.show{
+  display: block
+}
+
+
+@media (max-width: 600px) {
+  .link-add .add-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .link-add input,
+  .link-add select,
+  .link-add textarea {
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  .link-add .add-actions button {
+    flex: 1;
+    min-height: 44px;
+  }
+
+ 
+
+
+
+}

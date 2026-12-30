@@ -1,0 +1,16 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", sans-serif;
+  color: #202b2b;
+  background: #f3f6f2;
+  
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.content {
+  margin: 0 10px;
+  text-align: left;
+}
